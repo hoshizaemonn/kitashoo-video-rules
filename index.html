@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>きたしょー案件 テロップ・編集ルール正本</title>
+<style>
+  :root{
+    --ink:#1a1a1f; --sub:#5c5c6b; --line:#e3e3ea; --bg:#f7f7fa; --card:#fff;
+    --red:#c8281e; --blue:#1b3a8a; --green:#1a7a3c; --yellow:#e8c531;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;padding:32px 20px}
+  .wrap{max-width:900px;margin:0 auto}
+  header{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:28px}
+  h1{font-size:26px;font-weight:800}
+  .lead{color:var(--sub);font-size:13px;margin-top:6px}
+  h2{font-size:19px;font-weight:800;margin:36px 0 14px;padding-left:12px;border-left:5px solid var(--ink)}
+  h3{font-size:15px;font-weight:700;margin:22px 0 8px;color:var(--sub)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:16px}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:middle}
+  th{background:#f0f0f5;font-weight:700;white-space:nowrap}
+  .scroll{overflow-x:auto}
+  ul{padding-left:22px}li{margin:7px 0}
+  ol{padding-left:22px}
+  .swatch{display:inline-block;padding:3px 12px;border-radius:4px;font-weight:800;font-size:15px;white-space:nowrap}
+  .s-blue{color:var(--blue);text-shadow:0 0 3px #fff,1px 1px 0 #fff,-1px -1px 0 #fff}
+  .s-red{color:var(--red)}
+  .s-redza{background:var(--red);color:#fff}
+  .s-yellowza{background:var(--yellow);color:#1a1a1f}
+  .s-green{color:var(--green)}
+  .s-gold{background:linear-gradient(180deg,#f6df8a,#c9931a);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  figure{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  figure img{width:100%;height:auto;display:block}
+  figcaption{font-size:12px;color:var(--sub);padding:8px 10px;border-top:1px solid var(--line)}
+  .note{background:#fffbe9;border:1px solid #ecdca6;border-left:5px solid var(--yellow);border-radius:6px;padding:14px 18px;font-size:14px;margin-bottom:16px}
+  footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--sub);text-align:center}
+  @media print{body{background:#fff;padding:0}.card,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>きたしょー案件 テロップ・編集ルール正本</h1>
+  <div class="lead">株式会社斗 ／ 2026-08-07 時点 ／ 出典: ChatWork「NorthWing⇄斗◇動画編集G」全322メッセージ（2026/05/17〜2026/08/07）から抽出・統合</div>
+</header>
+
+<div class="note">
+  クライアント（北村さん）から提示されたルールを1枚に統合したものです。<strong>テロップを作る前・チェックする前に必ずここを見ます。</strong>
+</div>
+
+<h2>1. テロップの優先順位</h2>
+<div class="card">
+  <ol>
+    <li>原稿に合わせる</li>
+    <li>原稿にないものは追加でテロップを作成する</li>
+    <li>無駄な語尾を削る</li>
+  </ol>
+  <p style="margin-top:10px">※ 原稿と実際に話している文章が違う場合は、<b>話している方</b>をテロップにする</p>
+</div>
+
+<h2>2. 色・装飾の使い分け（7種）</h2>
+<div class="card scroll">
+<table>
+  <tr><th>用途</th><th>スタイル</th><th>見え方</th></tr>
+  <tr><td>超重要なフレーズ</td><td>明朝体（赤 or 黄）</td><td><span class="swatch s-gold">このプロンプトが鍵</span></td></tr>
+  <tr><td>重要な固有名詞</td><td>赤座布団</td><td><span class="swatch s-redza">予約→来店→施術</span></td></tr>
+  <tr><td>固有名詞</td><td>赤</td><td><span class="swatch s-red">Codex</span></td></tr>
+  <tr><td>重要なフレーズ</td><td>赤</td><td><span class="swatch s-red">完全に別次元</span></td></tr>
+  <tr><td>標準テロップ</td><td>青</td><td><span class="swatch s-blue">この4つに生まれ変わりました</span></td></tr>
+  <tr><td>視聴者の声・プロンプト</td><td>緑</td><td><span class="swatch s-green">このサイト作って</span></td></tr>
+  <tr><td>箇条書き</td><td>黄色座布団</td><td><span class="swatch s-yellowza">Antigravity CLI</span></td></tr>
+  <tr><td>選択肢・ボタン・心の声・プロンプト</td><td>鉤括弧「」</td><td>「PC版のみ」を選択します</td></tr>
+</table>
+</div>
+
+<h2>3. 無駄な語尾を削る</h2>
+<div class="card scroll">
+<table>
+  <tr><th>変更前</th><th>変更後</th></tr>
+  <tr><td>使用可能ということです</td><td>使用可能</td></tr>
+  <tr><td>開発ツールです</td><td>開発ツール</td></tr>
+  <tr><td>んですよね</td><td>です</td></tr>
+  <tr><td>ですね</td><td>です</td></tr>
+</table>
+</div>
+
+<h2>4. 書式・配置</h2>
+<div class="card">
+  <ul>
+    <li><b>「、」「。」は使わない</b>（「、」の代わりに半角スペース）</li>
+    <li><b>短文で切り替えすぎない</b>（原則2行で一気に表示。切替が早いと認識できない）</li>
+    <li><b>改行位置までこだわる</b>（単語の途中で折り返さない）</li>
+    <li><b>中央寄せ</b>にする</li>
+    <li>フォントは<b>源ノ角ゴシック Heavy</b></li>
+    <li>オープニングと画面収録で<b>フォントサイズが変わる</b>（画面収録の方が小さい）</li>
+    <li>サムネイル・見せたい箇所と<b>被らない</b>。被る場合は画面全体を上げる／サムネイルを上げる</li>
+  </ul>
+</div>
+
+<h2>5. デザイン見本（クライアント提供画像）</h2>
+<div class="grid">
+  <figure><img src="images/bullet_yellow.png" alt="箇条書きテロップ"><figcaption>箇条書き＝<b>黄色ベタ座布団＋黒文字</b>を画面中央に積む。文字は座布団の上下中央。下部の青が標準テロップ</figcaption></figure>
+  <figure><img src="images/red_zabuton.png" alt="赤座布団テロップ"><figcaption>赤座布団＝<b>赤ベタ＋白抜き文字</b>。画面下部・横幅いっぱい</figcaption></figure>
+  <figure><img src="images/gold_emphasis.png" alt="さらに強調"><figcaption>さらに強調＝<b>金グラデ文字＋白フチ</b></figcaption></figure>
+  <figure><img src="images/thumbnail_overlap.png" alt="サムネイル被り"><figcaption>NG例＝サムネイルとテロップが被っている状態</figcaption></figure>
+</div>
+
+<h2>6. 映像・カットのルール</h2>
+<div class="card">
+  <h3>ジャンプカット</h3>
+  <ul>
+    <li>基本は<b>強くしすぎない・気持ち緩め</b></li>
+    <li>語尾（「す」「ね」）が切れたら<b>詰めすぎ</b>のサイン → 後を緩める</li>
+    <li>例外＝<b>詰める場所</b>: オープニング／LINE誘導シーン／エンディング誘導シーン</li>
+  </ul>
+
+  <h3>画面の見せ方</h3>
+  <ul>
+    <li><b>図解を全画面表示している間はテロップを出さない。</b>代わりに話している該当箇所に<b>赤枠</b>を入れる</li>
+    <li>「プロンプト実行 → <b>AIが思考開始（約1秒）</b> → 作業完了」の<b>思考シーンを省略しない</b></li>
+    <li>出力結果・ターミナル・サイドバーなど<b>見えにくい箇所は画面を拡大</b>する</li>
+    <li>話している箇所にタイミング良く<b>赤枠</b>を入れる</li>
+    <li>デザインを見せる時は<b>セクションの主役が中央</b>に来るように（上部の見切れ厳禁）</li>
+    <li>画面収録は下にテロップが入る余白を空けて少し拡大しておく</li>
+    <li>細かいUI操作は静止画で繋ぐ／無音シーンは極力ゼロに</li>
+  </ul>
+</div>
+
+<h2>7. モデリング対象（クライアント指定）</h2>
+<div class="card scroll">
+<table>
+  <tr><th>用途</th><th>参照先</th></tr>
+  <tr><td>テロップ全般の完コピ対象</td><td>Antigravity動画（きたしょーさん公開済み）</td></tr>
+  <tr><td>冒頭テロップの配置・サイズ・カラー</td><td>https://youtu.be/68mrueBXwPc</td></tr>
+  <tr><td>配置＆カラー＆アニメーションの最適化</td><td>https://www.youtube.com/@webtoshi</td></tr>
+</table>
+</div>
+
+<footer>株式会社斗（hishaku）／社内確認用・非公開 ／ 元データ: <code>~/Desktop/きたしょーさん案件/_テロップ・編集ルール正本.md</code></footer>
+
+</div>
+</body>
+</html>
